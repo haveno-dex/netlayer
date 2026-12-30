@@ -1,0 +1,6 @@
+jdk:
+  - openjdk21
+install:
+  # wrapper plugins before 3.3 read -Dmaven, later ones -DdistributionUrl
+  - mvn wrapper:wrapper -Dmaven=3.9.9 -DdistributionUrl=https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.9/apache-maven-3.9.9-bin.zip
+  - ./mvnw clean install -DskipTests
