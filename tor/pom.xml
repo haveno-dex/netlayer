@@ -23,8 +23,8 @@
         <dependency>
             <groupId>com.github.haveno-dex</groupId>
             <artifactId>jtorctl</artifactId>
-            <!-- v1.7 -->
-            <version>d38f9e8b9598dec3eeda8c6139bdfd66e27b8bd1</version>
+            <!-- v1.8 -->
+            <version>5885a56c99164ef4e5396542a83677832e542efb</version>
         </dependency>
         <dependency>
             <groupId>org.apache.commons</groupId>
